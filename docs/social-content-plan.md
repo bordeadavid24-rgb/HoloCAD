@@ -46,7 +46,7 @@ These are draft topics, not agreed publishing dates. Start after the launch deci
 
 ## Recommended first three, November 18
 
-These are drafts for Petre, Stefan, and David. They are not assigned, not approved, and not published. Film them from https://holocad26.pages.dev. Each caption must name Samsung Solve for Tomorrow and include all three hashtags. The brand frames show only `#SFTRomania2026`, so the caption has to carry the other two. Say the engine on the page is an illustrative concept. The physical prototype starts only if the team is selected. The voice on the page is prepared narration, not a live assistant. Do not use the Samsung logo.
+These are drafts for Petre, Stefan, and David. They are not assigned, not approved, and not published. Film them from https://holocad26.pages.dev. On November 22 the user decided to buy `holocad26.com` the next day. Keep the `pages.dev` address in these captions until that name is actually serving the site. Each caption must name Samsung Solve for Tomorrow and include all three hashtags. The brand frames show only `#SFTRomania2026`, so the caption has to carry the other two. Say the engine on the page is an illustrative concept. The physical prototype starts only if the team is selected. The voice on the page is prepared narration, not a live assistant. Do not use the Samsung logo.
 
 | Order | What to show | Caption draft |
 | --- | --- | --- |

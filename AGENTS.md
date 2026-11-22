@@ -12,6 +12,6 @@ Current focus: website launch and frequent social videos. Bordea David owns soft
 
 The intended source repository belongs to `bordeadavid24-rgb`, not `lalachmoon`. Preserve Git history and the old repository; verify the intended destination before pushing. Never publish `.env.local`, credentials, `.git`, `node_modules`, private participant documents or account recovery details. The deployed website is a concept presentation; do not claim the physical prototype, live AI or measured classroom results exist without evidence.
 
-The website address must cost nothing. Keep the existing free `https://holocad26.pages.dev` address. Do not buy a domain, propose a paid domain as required work, or enable a paid plan/trial/renewal. The earlier `.com`/`.ro`/`.app` preference is subordinate to David's explicit zero-cost requirement.
+On November 22, 2026 the user decided to buy `holocad26.com` the next day. That is the one paid address. Do not buy it from an assistant session, do not buy any other domain, and do not enable a paid hosting plan. Until the name is registered and connected, the public site stays `https://holocad26.pages.dev`.
 
 Run checks appropriate to the change. Website releases use the documented release and live-browser checks. Documentation-only changes need link/consistency and diff checks, not another browser suite. Keep the maintenance record current during active sessions; do not imply background monitoring or scheduled posting is running unless it has actually been configured.

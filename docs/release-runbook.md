@@ -2,7 +2,7 @@
 
 The current Cloudflare Pages project is `holocad26`. Its public origin, `https://holocad26.pages.dev`, is recorded in `site.config.json` so ordinary future builds keep the correct canonical URL and sitemap. `HOLOCAD_SITE_URL` overrides that public setting for a custom domain or another deployment.
 
-David requires a zero-cost website address. Keep the existing `pages.dev` origin; custom-domain purchase and paid hosting upgrades are outside the current scope. The alternate-domain instructions below are technical reference only, not a pending launch requirement.
+On November 22, 2026 the user decided to buy `holocad26.com` the next day. Until that name is registered and answers on HTTPS, keep `https://holocad26.pages.dev` as the public origin. Do not buy the domain from this runbook, do not buy any other name, and do not enable a paid hosting plan. After the user owns `holocad26.com`, connect only that name to project `holocad26` and rebuild with the command below.
 
 Use Node 24 (`.nvmrc`). Install the locked dependencies with `npm ci`. The existing production assets are already present; releasing does not need narration generation, an ElevenLabs key or paid API calls.
 

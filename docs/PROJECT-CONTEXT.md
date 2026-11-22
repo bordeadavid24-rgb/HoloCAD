@@ -1,6 +1,6 @@
 # HoloCAD project context and decisions
 
-Last updated: November 18, 2026, after the iPhone report and the posting plan. Read this with `PROJECT-TODO.md`. This is the shared handoff for any assistant working from this repository; other tools will need this repository or these files supplied to them.
+Last updated: November 22, 2026, after the decision to buy `holocad26.com`. Read this with `PROJECT-TODO.md`. This is the shared handoff for any assistant working from this repository; other tools will need this repository or these files supplied to them.
 
 ## Confirmed by David on November 13
 
@@ -14,7 +14,7 @@ Last updated: November 18, 2026, after the iPhone report and the posting plan. R
 - Real-phone checks stay open until a physical iPhone/Safari and Android/Chrome have been used for the interaction checklist. An emulator result does not close that item. On November 18 the user reported that no Android phone was available and that the live site looks good on an iPhone. That report is a visual impression. Scrolling, rotation, part selection, mute, the narrated film, the menu, the team image, and landscape were not verified from here.
 - AI evaluation and classroom testing are after-launch work. The later demonstration/pitch plan will be discussed separately.
 - David wants the source under GitHub user `bordeadavid24-rgb`, not `lalachmoon`.
-- Latest domain constraint: the address must be completely free. Use the existing `https://holocad26.pages.dev` address. The earlier preference for `holocad.com`, `.ro` or `.app` does not authorize registration fees. Do not buy a domain, enable a paid plan or propose introductory-free offers with paid renewals as a zero-cost solution.
+- On November 22, 2026 the user decided to pay for `holocad26.com` the next day. Verisign RDAP still returned no record that day. The purchase stays with the user. No other domain and no paid hosting plan is authorized. `https://holocad26.pages.dev` remains the public site until the new name is registered and connected.
 - Assistants should maintain the task list, release evidence and maintenance history during active work. No unattended monitoring, automatic posting or scheduled maintenance is configured.
 
 ## Roles
@@ -32,7 +32,7 @@ Last updated: November 18, 2026, after the iPhone report and the posting plan. R
 
 | Phase | Status / gate | Work |
 | --- | --- | --- |
-| Website and social launch | Current priority | Source ownership, existing free address, website checks, reusable video workflow and content backlog |
+| Website and social launch | Current priority | Source ownership, `holocad26.com` after the user buys it, website checks, reusable video workflow and content backlog |
 | Application | David is already working on it; expanded work after website launch | Establish the app's actual state before planning or claiming features |
 | Physical prototype | Only if selected for the further competition phase | Lesson/hardware decisions, optical experiment, measurements, bill of materials, enclosure |
 | AI and classroom validation | After launch, with a usable demo and a separate decision | Reviewed explanations first; evaluate AI and test with a teacher later |
@@ -51,7 +51,7 @@ Last updated: November 18, 2026, after the iPhone report and the posting plan. R
 
 ## Domain investigation: November 13
 
-**Superseded as an active purchase task:** David subsequently required a zero-cost address. Keep `holocad26.pages.dev`, already deployed with HTTPS, as the production origin. No paid custom domain is required for launch. The registry findings below are historical research, not a purchase recommendation or an open budget request.
+**November 22, 2026:** the user will buy `holocad26.com` on November 23. The `.com` registry still had no record for it on November 22. Buy only that name, in David's account, and keep the renewal private. After it is registered, connect it to Cloudflare Pages project `holocad26`, rebuild with `HOLOCAD_SITE_URL=https://holocad26.com`, and leave `https://holocad26.pages.dev` working. The November 13 findings below stay historical. `holocad.com` was already registered. No other name is approved.
 
 | Domain | Registry result | Decision |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ Last updated: November 18, 2026, after the iPhone report and the posting plan. R
 | `holocad.ro` | RoTLD WHOIS returned no entries | Appears unregistered; final availability, price and any restrictions must be confirmed by the registrar |
 | `holocad.app` | Google Registry RDAP returned 404, `holocad.app not found` | Appears unregistered; premium/reserved status and checkout price remain unconfirmed |
 
-Availability is not a reservation, and an unregistered domain is not free of charge. Do not pursue registration under the current zero-cost requirement. Keep production canonical metadata on the working `pages.dev` origin.
+Availability is not a reservation. `holocad26.com` is the only name approved for purchase, and the user makes that purchase. Keep the live canonical address on `pages.dev` until the new name answers on HTTPS.
 
 Sources: [Verisign .com RDAP](https://rdap.verisign.com/com/v1/domain/holocad.com), [Google Registry .app RDAP](https://pubapi.registry.google/rdap/domain/holocad.app), [RoTLD WHOIS](https://rotld.ro/whois/), [RoTLD prices](https://www.rotld.ro/prices/).
 
@@ -69,6 +69,7 @@ At each relevant work session, read this context and the open tasks, check the l
 
 | Date | Evidence / action | Remaining follow-up |
 | --- | --- | --- |
+| November 22, 2026 | The user decided to buy `holocad26.com` on November 23. Verisign RDAP returned no record for that name. The purchase was not made from this session | After purchase, connect that name to Pages project `holocad26` and verify it. The confirmation email, the first posts, two-factor authentication, the iPhone checklist, Android, and the private-message unfurl remain open |
 | November 18, 2026 | The user reported that the live site looks good on an iPhone and that no Android phone was available. GitHub and Cloudflare two-factor authentication stay off because the user will turn them on later. A recommended first three posts were written in `social-content-plan.md`. Nothing was published | The confirmation email, a full iPhone interaction pass, a real Android phone, a private-message unfurl, and the later two-factor setup remain open. Who posts, from which account, and who approves each clip are still undecided |
 | November 18, 2026 | Rechecked https://holocad26.pages.dev. The corrected description is in the live card, and an external crawler read that title, description, and 1200×630 image. Both release ZIPs matched their checksums. The Cloudflare API reported two-factor authentication is not enabled for the signed-in account. No phone was attached, and Chrome had no open window, so the confirmation email and GitHub setting were not reopened. The public competition page still shows a registration banner after the calendar date of November 17 | GitHub and Cloudflare two-factor authentication, the confirmation email, a real iPhone, a real Android phone, and a private-message unfurl remain open |
 | November 17, 2026 | Uploaded the corrected build to Cloudflare Pages `holocad26` from the `bordeadavid24@gmail.com` account. Production https://holocad26.pages.dev serves the concept-stage wording. Live header, media, and desktop/mobile browser checks passed. The November 13 ZIP was kept as `releases/holocad-site-2026-11-13.zip` | GitHub and Cloudflare two-factor authentication, the confirmation email, a real iPhone, a real Android phone, and a private-message unfurl remain open. `npm audit` reports a picomatch ReDoS advisory in Vite's build tools; the published files do not contain picomatch, and the audit's forced fix would downgrade Vite |
@@ -89,6 +90,7 @@ At each relevant work session, read this context and the open tasks, check the l
 - November 13: Changed local Git `origin` to `bordeadavid24-rgb/HoloCAD`. Remote creation was still blocked at that time; the old repository was not deleted or changed.
 - November 17: Created public `bordeadavid24-rgb/HoloCAD` with David's stored GitHub credential, pushed the existing history, and confirmed CI on `main`. Left `lalachmoon/HoloCAD` unchanged.
 - November 17: Compared the team and the website with the public Solve for Tomorrow rules. The competition name may be used; the Samsung logo may not. Prototype and classroom work stay behind selection. Details are in `competition-status.md`.
+- November 22: The user will buy `holocad26.com` on November 23. The registry still had no record. No purchase was made in this session. `pages.dev` stays public until that name is connected. No other domain or paid hosting plan was approved.
 - November 18, later: The user reported a good visual check of the live site on an iPhone and said no Android phone was available. GitHub and Cloudflare two-factor authentication stay for the user to turn on later. The first post recommendations are in `social-content-plan.md`. No post was published, and no one was assigned as the account operator.
 - November 18: The live share card serves the corrected description. Cloudflare two-factor authentication is not enabled on the signed-in account and was left off. The public registration banner was still up after the calendar date; no second entry was submitted.
 - November 17: Uploaded the corrected concept copy to Cloudflare Pages project `holocad26`. The public site passed the live and browser checks. The November 13 package remains the local rollback copy.
