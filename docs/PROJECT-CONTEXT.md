@@ -1,6 +1,6 @@
 # HoloCAD project context and decisions
 
-Last updated: November 22, 2026, after the decision to buy `holocad26.com`. Read this with `PROJECT-TODO.md`. This is the shared handoff for any assistant working from this repository; other tools will need this repository or these files supplied to them.
+Last updated: November 22, 2026, after the first three clips and the inbox check. Read this with `PROJECT-TODO.md`. This is the shared handoff for any assistant working from this repository; other tools will need this repository or these files supplied to them.
 
 ## Confirmed by David on November 13
 
@@ -11,7 +11,7 @@ Last updated: November 22, 2026, after the decision to buy `holocad26.com`. Read
 - The coordinating teacher named on the form is Dr. Ing. Prof. Alexandru Constantin Tulica. The students named for the entry are Bordea David, Oprea Petre Teodor and Cheslerean Stefan. On November 17 the user confirmed that all three students are 16–19 and enrolled at the school, and that the school has given permission for the team photograph and the school references. The permission document and the registration confirmation were not copied into this repository.
 - Immediate priorities are the website and frequent social-media videos, aiming for nearly daily uploads.
 - Build the physical first prototype only if the team reaches the further competition phase. Do not purchase hardware or start fabrication now.
-- Real-phone checks stay open until a physical iPhone/Safari and Android/Chrome have been used for the interaction checklist. An emulator result does not close that item. On November 18 the user reported that no Android phone was available and that the live site looks good on an iPhone. That report is a visual impression. Scrolling, rotation, part selection, mute, the narrated film, the menu, the team image, and landscape were not verified from here.
+- On November 22 the user said the phone check is all good. That closes the real-phone item as a user report. It was not repeated from this machine.
 - AI evaluation and classroom testing are after-launch work. The later demonstration/pitch plan will be discussed separately.
 - David wants the source under GitHub user `bordeadavid24-rgb`, not `lalachmoon`.
 - On November 22, 2026 the user decided to pay for `holocad26.com` the next day. Verisign RDAP still returned no record that day. The purchase stays with the user. No other domain and no paid hosting plan is authorized. `https://holocad26.pages.dev` remains the public site until the new name is registered and connected.
@@ -69,6 +69,7 @@ At each relevant work session, read this context and the open tasks, check the l
 
 | Date | Evidence / action | Remaining follow-up |
 | --- | --- | --- |
+| November 22, 2026 | Filmed the first three vertical clips from the live site into local `social-clips/`. They use the macOS Romanian voice and were not published. The user said the phone check is all good. The signed-in Gmail has no message from the organizer address | Who posts and who approves. The school inbox is still signed out. The 6th-edition thread body was not opened |
 | November 22, 2026 | The user decided to buy `holocad26.com` on November 23. Verisign RDAP returned no record for that name. The purchase was not made from this session | After purchase, connect that name to Pages project `holocad26` and verify it. The confirmation email, the first posts, two-factor authentication, the iPhone checklist, Android, and the private-message unfurl remain open |
 | November 18, 2026 | The user reported that the live site looks good on an iPhone and that no Android phone was available. GitHub and Cloudflare two-factor authentication stay off because the user will turn them on later. A recommended first three posts were written in `social-content-plan.md`. Nothing was published | The confirmation email, a full iPhone interaction pass, a real Android phone, a private-message unfurl, and the later two-factor setup remain open. Who posts, from which account, and who approves each clip are still undecided |
 | November 18, 2026 | Rechecked https://holocad26.pages.dev. The corrected description is in the live card, and an external crawler read that title, description, and 1200×630 image. Both release ZIPs matched their checksums. The Cloudflare API reported two-factor authentication is not enabled for the signed-in account. No phone was attached, and Chrome had no open window, so the confirmation email and GitHub setting were not reopened. The public competition page still shows a registration banner after the calendar date of November 17 | GitHub and Cloudflare two-factor authentication, the confirmation email, a real iPhone, a real Android phone, and a private-message unfurl remain open |
@@ -90,6 +91,7 @@ At each relevant work session, read this context and the open tasks, check the l
 - November 13: Changed local Git `origin` to `bordeadavid24-rgb/HoloCAD`. Remote creation was still blocked at that time; the old repository was not deleted or changed.
 - November 17: Created public `bordeadavid24-rgb/HoloCAD` with David's stored GitHub credential, pushed the existing history, and confirmed CI on `main`. Left `lalachmoon/HoloCAD` unchanged.
 - November 17: Compared the team and the website with the public Solve for Tomorrow rules. The competition name may be used; the Samsung logo may not. Prototype and classroom work stay behind selection. Details are in `competition-status.md`.
+- November 22, later: The user said the phone check is all good. The first three clips were filmed locally and not published. The signed-in Gmail for the hosting account has no message from the organizer address.
 - November 22: The user will buy `holocad26.com` on November 23. The registry still had no record. No purchase was made in this session. `pages.dev` stays public until that name is connected. No other domain or paid hosting plan was approved.
 - November 18, later: The user reported a good visual check of the live site on an iPhone and said no Android phone was available. GitHub and Cloudflare two-factor authentication stay for the user to turn on later. The first post recommendations are in `social-content-plan.md`. No post was published, and no one was assigned as the account operator.
 - November 18: The live share card serves the corrected description. Cloudflare two-factor authentication is not enabled on the signed-in account and was left off. The public registration banner was still up after the calendar date; no second entry was submitted.

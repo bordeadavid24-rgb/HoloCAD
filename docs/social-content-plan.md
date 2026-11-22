@@ -36,13 +36,16 @@ These are draft topics, not agreed publishing dates. Start after the launch deci
 
 | Clip | Script / files | Claim check | Approval | Platform / published URL | Date | Observation / next idea |
 | --- | --- | --- | --- | --- | --- | --- |
+| 1 | `social-clips/01-un-motor.mp4` | Live site, concept wording, exploded engine | Not approved | Not published | November 22, 2026 | Romanian macOS voice. Caption stays in the draft above |
+| 2 | `social-clips/02-pistonul.mp4` | Piston, connecting rod, then crankshaft on the live demo | Not approved | Not published | November 22, 2026 | On-screen line follows the part. The ending holds the crankshaft |
+| 3 | `social-clips/03-echipa.mp4` | Team photograph and school wording already on the site | Not approved | Not published | November 22, 2026 | School permission was confirmed by the user on November 17 |
 
 ## Before publishing
 
 - Use original, licensed or platform-authorized footage/music; retain any required credits.
 - Get permission before publishing identifiable people, voices, school material or private screens. Hide notifications and local credentials in captures.
 - Label renders and proposed capabilities clearly. Do not present website narration as live AI, or a reflection concept as proof of a built physical prototype.
-- Check captions, audio, the final link and the platform preview. On November 18 the user reported that the live site looks good on an iPhone and that no Android phone was available. That does not close the interaction checklist. Do not mark a phone check complete just because a clip looks correct.
+- Check captions, audio, the final link and the platform preview. On November 22 the user said the phone check is all good. That is a user report. Do not treat a clip as a phone test.
 
 ## Recommended first three, November 18
 
@@ -51,7 +54,7 @@ These are drafts for Petre, Stefan, and David. They are not assigned, not approv
 | Order | What to show | Caption draft |
 | --- | --- | --- |
 | 1 | 15–25 seconds, vertical. First frame: the live engine already on screen, with the words “Un motor, desfăcut în aer.” Say one sentence, then the address. | HoloCAD este un concept de afișaj educațional. Pe site rotești un model CAD și desfaci piesele, ca să vezi cum se leagă. Prototipul fizic începe doar dacă suntem selectați. https://holocad26.pages.dev Proiect al Liceului Internațional PREMS, înscris la Samsung Solve for Tomorrow. #SFTRomania2026 #SFTRO26 #SFT_ROMANIA_2026 |
-| 2 | 15–25 seconds, vertical. First frame: the piston already selected. Then select the connecting rod, the crankshaft, and reset. On-screen words: “Atingi pistonul. Rămâne doar pistonul.” | Motorul de pe site este o demonstrație. Atingi pistonul, biela sau arborele cotit și vezi piesa separat. Așa vrem să facem o schemă plată mai ușor de înțeles. https://holocad26.pages.dev Samsung Solve for Tomorrow. #SFTRomania2026 #SFTRO26 #SFT_ROMANIA_2026 |
+| 2 | 15–25 seconds, vertical. First frame: the piston already selected. Then the connecting rod, then the crankshaft. The filmed file holds the crankshaft. On-screen words follow the part: “Pistonul.”, “Biela.”, “Arborele cotit.” | Motorul de pe site este o demonstrație. Atingi pistonul, biela sau arborele cotit și vezi piesa separat. Așa vrem să facem o schemă plată mai ușor de înțeles. https://holocad26.pages.dev Samsung Solve for Tomorrow. #SFTRomania2026 #SFTRO26 #SFT_ROMANIA_2026 |
 | 3 | 15–20 seconds, vertical. First frame: the team photograph already on the site. School permission for that photograph and the school wording was confirmed by the user on November 17. The permission paper stays private. | Suntem echipa HoloCAD, de la Liceul Internațional PREMS. Lucrăm la un concept pentru orele în care un desen plat nu ajunge. https://holocad26.pages.dev Samsung Solve for Tomorrow. #SFTRomania2026 #SFTRO26 #SFT_ROMANIA_2026 |
 
 After these three, keep a buffer of two or three different clips from the backlog above. The next honest ones are why a flat diagram is hard, how a floating-image display works as an explanation rather than a built device, and one teacher-reviewed question. A human still approves and uploads each clip.

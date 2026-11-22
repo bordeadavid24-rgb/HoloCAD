@@ -153,6 +153,7 @@ vite.config.ts.timestamp-*
 
 # Local release packages and browser reports
 releases/
+social-clips/
 test-results/
 playwright-report/
 .vercel/
